@@ -1,0 +1,41 @@
+﻿product_id,catalog_name,category,media_style,image_file,status
+1,سماعة HAVIT H2035U RGB,سماعات,light,product-01-havit-h2035u.jpg,Local photo
+2,سماعة HAVIT HV-H2232D RGB,سماعات,light,product-02-havit-headset-white-rgb.jpg,Local photo
+3,سماعة HAVIT H2022U 7.1,سماعات,light,product-03-havit-headset-red-black.jpg,Local photo
+4,سماعة HAVIT H2030F Pro,سماعات,light,product-04-havit-headset-black-red.jpg,Local photo
+5,سماعة HAVIT H2031D Studio,سماعات,dark,product-05-havit-h2031d-pro.jpg,Upgraded studio render
+6,سماعة HAVIT H2019U RGB,سماعات,light,product-06-havit-rgb-gaming-headset.jpg,Local photo
+7,سماعة HyperX Cloud III Wireless,سماعات,dark,product-31-hyperx-cloud-3-wireless.jpg,New studio render
+8,سماعة NOVA Studio Pro Wireless,سماعات,dark,hero-nova-headset.jpg,New studio render
+9,كيبورد Razer BlackWidow V3,كيبوردات,dark,product-07-razer-macro-keyboard.jpg,Local photo
+10,كيبورد Razer BlackWidow V4 Pro,كيبوردات,dark,product-08-razer-blackwidow-v4-pro.jpg,Local photo
+11,كيبورد Razer BlackWidow V4 X Quartz,كيبوردات,light,product-09-razer-rgb-keyboard-pink.jpg,Local photo
+12,كيبورد Razer Huntsman V3 Pro,كيبوردات,dark,product-10-razer-huntsman-v3-pro.jpg,Local photo
+13,كيبورد Razer Ornata V3,كيبوردات,dark,product-11-razer-ornata-v3-x.jpg,Local photo
+14,كيبورد Razer BlackWidow V4 75%,كيبوردات,dark,product-12-razer-blackwidow-v4-75.jpg,Local photo
+15,معالج AMD Ryzen 5 5600,قطع الكمبيوتر,light,product-13-amd-ryzen-cpu.jpg,Local photo
+16,كارت شاشة PNY GeForce RTX 3060 12GB,قطع الكمبيوتر,light,product-14-pny-geforce-rtx-3060.jpg,Local photo
+17,ذاكرة G.SKILL Trident Z RGB 16GB DDR4,قطع الكمبيوتر,dark,product-15-gskill-ddr4-rgb.jpg,Upgraded studio render
+18,قرص Samsung 980 NVMe SSD 1TB,قطع الكمبيوتر,dark,product-16-samsung-980-nvme.jpg,Upgraded studio render
+19,لوحة أم ASUS Prime A520M-E,قطع الكمبيوتر,dark,product-17.svg,Upgraded custom dark SVG
+20,مزود طاقة Elementum E2 550W,قطع الكمبيوتر,dark,product-18.svg,Upgraded custom dark SVG
+21,مبرد مائي NZXT Kraken 240 RGB LCD,قطع الكمبيوتر,dark,product-32-nzxt-kraken-240-rgb.jpg,New studio render
+22,PlayStation 5 Slim Disc Edition,بلايستيشن,light,product-19-playstation-5-slim-disc.jpg,Local photo
+23,PlayStation 5 Slim Digital Edition,بلايستيشن,light,product-20-playstation-5-bundle.jpg,Local photo
+24,PS5 Slim Limited Gold Collector Bundle,بلايستيشن,light,extra-ps5-ghost-of-yotei-gold-bundle.jpg,Activated archive photo
+25,وحدة تحكم Sony DualSense White,بلايستيشن,light,product-21-dualsense-white-controller.jpg,Local photo
+26,وحدة تحكم Sony DualSense Edge Pro,بلايستيشن,light,product-22-dualsense-blue-controller.jpg,Local photo
+27,وحدة تحكم DualSense Cobalt Blue,بلايستيشن,light,extra-dualsense-controller-blue-white.jpg,Activated archive photo
+28,قاعدة شحن DualSense الرسمية,بلايستيشن,light,product-23-dualsense-charging-station.jpg,Local photo
+29,PlayStation Portal Remote Player,بلايستيشن,light,product-24-playstation-portal.jpg,Local photo
+30,Grand Theft Auto V - PS5 Edition,ألعاب,dark,product-25-gta-v-ps5.jpg,Upgraded studio render
+31,Red Dead Redemption 2 - PS4,ألعاب,dark,product-26-rdr2-ps4.jpg,Upgraded studio render
+32,God of War Ragnarök - PS5,ألعاب,cover,product-27-god-of-war-ragnarok-ps5.jpg,Local cover art
+33,EA Sports FC 27 - PS4,ألعاب,cover,product-28-ea-sports-fc-27-ps4.jpg,Local cover art
+34,Gran Turismo 7 - PS5,ألعاب,cover,product-29-gran-turismo-7-ps5.jpg,Local cover art
+35,EA Sports UFC 5 - PS5,ألعاب,dark,product-30-ufc-5-ps5.jpg,Upgraded studio render
+36,ماوس Logitech G Pro X Superlight 2,تجهيزات الست أب والبث,dark,product-35-logitech-superlight-2.jpg,New studio render
+37,ماوس باد SteelSeries QcK Prism XL RGB,تجهيزات الست أب والبث,dark,product-36-steelseries-qck-prism-xl.jpg,New studio render
+38,شاشة MSI MAG 27" 2K QHD 170Hz,تجهيزات الست أب والبث,dark,product-37-msi-mag-27-qhd.jpg,New studio render
+39,ميكروفون HyperX QuadCast S RGB,تجهيزات الست أب والبث,dark,product-38-hyperx-quadcast-s-rgb.jpg,New studio render
+40,وحدة تحكم Elgato Stream Deck MK.2,تجهيزات الست أب والبث,dark,product-39-elgato-stream-deck-mk2.jpg,New studio render
